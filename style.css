@@ -1,0 +1,58 @@
+*{
+    padding: 0%;
+    margin: 1%;
+
+    background-color: rgba(127, 239, 168, 0.779);
+}
+
+
+h1{
+  color: #84482d;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: rgb(126, 159, 199);
+  border: 5px rgb(215, 70, 70) dashed;
+
+}
+
+
+img{
+    border: 2px solid #BE6841 ;
+    width: 150px;
+    height:auto;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+
+    grid-column:initial;
+    margin: 10px;
+    padding: 20px;
+    
+}
+
+hr{
+   border: 3px groove rgb(193, 193, 69) 
+}
+
+p{
+    display:inline-block;
+    color: #1c1d1f;
+    font-size: 18px;
+    
+    flex-direction: row-reverse;
+    justify-content: space-around;
+    text-align: center;
+    line-height: 1.5em;
+    
+    margin:10;
+    gap: 70px; /* Espacio entre párrafos */
+    margin-top: 30px; /* Espacio superior opcional */
+
+}
+
+
+hr{
+   border: 3px groove rgb(193, 193, 69) 
+}
+
